@@ -83,8 +83,10 @@ export const metadata = {
       "max-video-preview": -1,
     },
   },
+  // No canonical here. A page that sets no `alternates` inherits this object
+  // whole, so a canonical in the root layout becomes every page's canonical.
+  // Each route declares its own.
   alternates: {
-    canonical: "/",
     types: {
       "application/rss+xml": "/rss.xml",
     },

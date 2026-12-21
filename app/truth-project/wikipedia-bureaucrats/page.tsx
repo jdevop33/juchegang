@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ArrowLeft, Users, Shield, AlertTriangle, Globe } from "lucide-react"
 
 export const metadata = {
+  alternates: { canonical: "/truth-project/wikipedia-bureaucrats" },
   title: "Wikipedia's Hidden Power: Inside the bureaucrat system - Truth Project",
   description: "An investigation into Wikipedia's concentration of power among 16 anonymous bureaucrats and its impact on global knowledge.",
   openGraph: {

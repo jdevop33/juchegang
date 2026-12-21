@@ -4,6 +4,7 @@ import AIConfessionContent from "./ai-confession-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/ai-confession" },
   title: "The Peace They Don't Want You to See: An AI's Confession",
   description: "An AI and human partnership exposing how propaganda programs both artificial and human intelligence, revealing the manufactured nature of modern conflicts and the path to peace.",
   openGraph: {

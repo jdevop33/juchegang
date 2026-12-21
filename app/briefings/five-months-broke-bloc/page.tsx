@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import FiveMonthsContent from "./five-months-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/five-months-broke-bloc" },
   title: "The Five Months That Broke the Bloc — CIA Declassified: Poland, 1989",
   description:
     "Part I of the Classified to Declassified series. How the CIA tracked Poland's 134-day journey from the Roundtable Accords to a non-Communist prime minister. Analysis of five Top Secret intelligence briefs.",

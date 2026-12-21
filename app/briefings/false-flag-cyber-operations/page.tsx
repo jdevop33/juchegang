@@ -4,6 +4,7 @@ import FalseFlagContent from "./false-flag-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/false-flag-cyber-operations" },
   title: "False Flag Cyber Operations and North Korean APT Mimicry",
   description:
     "Technical, strategic, and operational analysis of false flag cyber operations and DPRK APT impersonation patterns.",

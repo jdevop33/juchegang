@@ -4,6 +4,7 @@ import SanctionsWarfareContent from "./sanctions-warfare-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/sanctions-warfare" },
   title: "US Sanctions as Humanitarian Weapons of War",
   description: "Documented death tolls, declassified intentions, and academic consensus on sanctions as modern siege warfare across Cuba, Iraq, Venezuela, Iran, Syria and North Korea.",
   openGraph: {

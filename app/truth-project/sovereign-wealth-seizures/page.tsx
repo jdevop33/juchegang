@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ArrowLeft, DollarSign, Scale, Globe, TrendingUp, AlertTriangle, History } from "lucide-react"
 
 export const metadata = {
+  alternates: { canonical: "/truth-project/sovereign-wealth-seizures" },
   title: "Sovereign Wealth Seizures Through History - Truth Project",
   description: "Comprehensive analysis of sovereign asset seizures from ancient conquests to today's frozen Russian central bank assets, revealing divergent cultural and legal perspectives.",
   openGraph: {

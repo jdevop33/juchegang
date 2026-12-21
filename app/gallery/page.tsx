@@ -6,6 +6,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import GalleryImage from "@/components/gallery-image"
 
 export const metadata = {
+  alternates: { canonical: "/gallery" },
   title: "Gallery - Juche GanG",
   description: "Media gallery of Juche GanG. Responsive images optimized for all devices.",
 }

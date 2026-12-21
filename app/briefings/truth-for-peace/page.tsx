@@ -4,6 +4,7 @@ import TruthForPeaceContent from "./truth-for-peace-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/truth-for-peace" },
   title: "Truth for Peace: Lessons from the Arduous March",
   description: "A collaborative analysis between AI and human on the manufactured division of Korea, the reality of the 1990s famine, and the path toward reunification and peace.",
   openGraph: {

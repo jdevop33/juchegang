@@ -6,6 +6,7 @@ import Link from "next/link"
 import { BlowbackContent } from "./blowback-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/blowback" },
   title: "Blowback: The Weaponization of Terror Designations | Juchegang",
   description:
     "How the country that built Al-Qaeda's infrastructure, created ISIS's officer corps, and nurtured Hamas now decides who is a terrorist and who isn't.",

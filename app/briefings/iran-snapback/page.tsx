@@ -5,6 +5,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import "./styles.css"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/iran-snapback" },
   title: "Europe's Last Stand: The Iran Sanctions Showdown",
   description: "How Europe's desperate attempt to enforce Iran sanctions exposes the collapse of Western financial power and the rise of a new world order.",
   openGraph: {

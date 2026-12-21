@@ -7,6 +7,7 @@ import Link from "next/link"
 import { TributeBillContent } from "./tribute-bill-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/tribute-bill" },
   title: "The Tribute Bill: The 500 Percent Tariff and De-Dollarization | Juchegang",
   description:
     "Lindsey Graham's last act, the 500 percent tariff, and the de-dollarization it may end up financing. Market structure brief with on-record quotes from four named officials, watch markers, and caveats.",

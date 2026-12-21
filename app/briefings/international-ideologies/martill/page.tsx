@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import MartillContent from "./martill-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/international-ideologies/martill" },
   title: "Benjamin Martill: International Ideologies – Five Paradigms",
   description:
     "Plain-language summary of Martill (2017) on five paradigms of ideological analysis in IR: analytical, historical, philosophical, critical, reflexive.",

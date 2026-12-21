@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ArrowLeft, Shield, Globe, AlertTriangle, Eye, Users, Database } from "lucide-react"
 
 export const metadata = {
+  alternates: { canonical: "/truth-project/wikipedia-neutrality" },
   title: "Wikipedia's Contested Neutrality: A Comprehensive Investigation - Truth Project",
   description: "Comprehensive investigation into systematic vulnerabilities to bias, institutional capture, and geopolitical manipulation that challenge Wikipedia's claims to neutrality.",
   openGraph: {

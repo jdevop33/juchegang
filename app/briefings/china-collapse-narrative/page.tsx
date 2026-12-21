@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import ChinaCollapseContent from "./china-collapse-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/china-collapse-narrative" },
   title: "The 'China Collapse' Narrative — A Data-Driven Refutation",
   description:
     "Comprehensive analysis debunking the persistent 'China is about to collapse' narrative using verified economic data, manufacturing output, and geopolitical indicators.",

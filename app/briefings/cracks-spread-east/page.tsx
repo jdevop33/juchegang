@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import CracksSpreadEastContent from "./cracks-spread-east-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/cracks-spread-east" },
   title: "The Cracks Spread East — CIA Declassified: Baltic Republics & East Germany, 1989",
   description:
     "Part II of the Classified to Declassified series. How the CIA watched the Baltic republics and East Germany slip Moscow's grip. Analysis of three Top Secret intelligence briefs from June-July 1989.",

@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import { BriefingBanner } from "@/components/briefing-banner"
 import NorthKoreaDeceptionContent from "./north-korea-deception-content"
 export const metadata = {
+  alternates: { canonical: "/briefings/north-korea-deception" },
   title: "The DPRK Narrative: Manufactured Threats and the War Machine",
   description:
     "A long-form analysis of how threat inflation, media funding pipelines, and frozen-conflict capitalism sustain the imperial security architecture.",

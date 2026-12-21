@@ -12,6 +12,7 @@ const NATOExpansionContent = dynamic(() => import("./nato-expansion-content"), {
 })
 
 export const metadata = {
+  alternates: { canonical: "/briefings/nato-expansion" },
   title: "The Ukraine Deception: How NATO Expansion Manufactured a War",
   description: "Analysis of NATO expansion violations, sabotaged peace talks, and systematic manufacturing of conflict for imperial objectives.",
   openGraph: {

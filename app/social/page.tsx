@@ -20,6 +20,7 @@ import { telegramFeed, telegramChannels } from "@/data/telegram-feed"
 import SocialContent from "./social-content"
 
 export const metadata = {
+  alternates: { canonical: "/social" },
   title: "Social Media",
   description: "Follow Juche GanG across platforms. Updates, media and analysis.",
   openGraph: {

@@ -7,6 +7,7 @@ import Link from "next/link"
 import { ReliabilityDeficitContent } from "./reliability-deficit-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/reliability-deficit" },
   title: "The Reliability Deficit: The Islamabad Memorandum in Open Breach | Juchegang",
   description:
     "Twenty days after the US and Iran signed a fourteen-point memorandum to end a war, every operative clause is contested. The collapse ledger, the license problem, and the deficit no signature can fix.",

@@ -4,6 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/architecture-of-sovereignty" },
   title: "The Architecture of Sovereignty and the Mechanics of Global Intervention",
   description:
     "A comprehensive analysis of the schism between state sovereignty and liberal interventionism, examining the DPRK's legal order, Western military operations, the human rights industry, and the military-industrial complex.",

@@ -7,6 +7,7 @@ import Link from "next/link"
 import { MirageShieldContent } from "./mirage-shield-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/mirage-shield" },
   title: "The Mirage of the Impenetrable Shield: Missile Defense 1991-2026 | Juchegang",
   description:
     "Thirty-five years of combat data on ballistic missile defense show one consistent pattern: advertised success rates collapse on contact with an adapting adversary. The verified record versus the marketing.",

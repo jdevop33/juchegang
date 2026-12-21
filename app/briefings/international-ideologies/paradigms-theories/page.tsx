@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import ParadigmsTheoriesContent from "./paradigms-theories-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/international-ideologies/paradigms-theories" },
   title: "Paradigms vs. Theories: Plain Guide for Social Science",
   description:
     "Clear summary of positivism, social constructionism, critical, and postmodern paradigms; and how theories differ — based on an open‑licensed chapter.",

@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import F35SystemicFragilityKrContent from "./f35-systemic-fragility-kr-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/f35-systemic-fragility-kr" },
   title: "체계적 취약성과 전략적 현실 — F-35 라이트닝 II 종합 평가",
   description: "F-35 라이트닝 II 프로그램의 종합 수명주기 평가 및 강대국 경쟁 시대의 서방 방위산업 역량 분석. 2조 달러 이상의 비용, 50% 가동률, 232:1 조선 역량 비율.",
   openGraph: {

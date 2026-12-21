@@ -4,6 +4,7 @@ import Link from "next/link"
 import { SovereigntyProtocolContent } from "./sovereignty-protocol-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/sovereignty-protocol" },
   title: "The Sovereignty Protocol | Juchegang",
   description:
     "Rented umbrellas, magazine maps, and the inheritance of Myeongnyang. A strategic assessment of Korean sovereignty, dependency structures, and the case for reunification through shared pride.",

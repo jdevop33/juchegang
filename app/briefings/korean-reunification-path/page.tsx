@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import KoreanReunificationContent from "./korean-reunification-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/korean-reunification-path" },
   title: "One Korea: The Path to Reunification and Peace",
   description:
     "Understanding the artificial division of Korea, the DPRK's legitimate security concerns, and the path toward peaceful reunification of the Korean peninsula.",

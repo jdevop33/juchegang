@@ -10,6 +10,7 @@ const FrozenConflictsContent = dynamic(() => import("./frozen-conflicts-content"
 })
 
 export const metadata = {
+  alternates: { canonical: "/briefings/frozen-conflicts-profit" },
   title: "Eisenhower's Warning: How Frozen Conflicts Fund the Military-Industrial Complex",
   description:
     "From Korea to Taiwan to Ukraine - how permanent tensions and frozen conflicts generate endless profits for the war machine, exactly as President Eisenhower predicted.",

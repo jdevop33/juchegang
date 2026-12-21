@@ -9,7 +9,7 @@ import { JucheHeader } from "@/components/juche-header"
 import { JucheFooter } from "@/components/juche-footer"
 import { motion } from "framer-motion"
 
-export default function TruthProjectPage() {
+export default function TruthProjectClient() {
   const { t, language } = useLanguage()
 
   const investigations = [
