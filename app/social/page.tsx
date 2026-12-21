@@ -6,7 +6,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import FocalImage from "@/components/focal-image"
 import { socialProfiles } from "@/lib/social-profiles"
 import { trustedSources } from "@/data/trusted-sources"
-import { fetchRssItems, extractFirstYouTubeUrl } from "@/lib/fetch-rss"
+import { fetchRssItems, extractFirstYouTubeUrl, fetchYouTubeChannelVideos, htmlToText } from "@/lib/fetch-rss"
 import { TrustedStoryCard } from "@/components/trusted-story-card"
 import TtsButton from "@/components/tts-button"
 import { featuredVideos } from "@/data/featured-videos"
@@ -34,41 +34,7 @@ export const metadata = {
 
 export const revalidate = 900 // 15 minutes
 
-type YouTubeVideo = {
-  id: string
-  title: string
-  publishedAt: string
-  thumbnail: string
-  url: string
-}
-
-async function fetchYouTube(channelIds: string[]): Promise<YouTubeVideo[]> {
-  try {
-    const params = new URLSearchParams()
-    if (channelIds.length > 0) params.set("channelIds", channelIds.join(","))
-    const res = await fetch(`/api/social/youtube?${params.toString()}`, { cache: "no-store" })
-    const json = await res.json()
-    return json.items ?? []
-  } catch {
-    return []
-  }
-}
-
-// Fetch recent videos for a specific YouTube channel (for Trusted Sources)
-async function fetchChannelVideos(channelId: string): Promise<YouTubeVideo[]> {
-  try {
-    const response = await fetch(`/api/youtube?channelId=${channelId}&action=videos`, { cache: 'no-store' })
-    if (!response.ok) return []
-    const data = await response.json()
-    return data.videos || []
-  } catch {
-    return []
-  }
-}
-
 export default async function SocialPage() {
-  const yt = await fetchYouTube([])
-
   // Trusted sources aggregation (server-side)
   const rssSources = trustedSources.filter((s) => s.kind === 'rss' && s.feedUrl)
   const youtubeSources = trustedSources.filter((s) => s.kind === 'youtube')
@@ -85,7 +51,7 @@ export default async function SocialPage() {
             title: it.title,
             url: it.link,
             publishedAt: it.pubDate,
-            summary: it.description,
+            summary: htmlToText(it.description),
             youtubeUrl: extractFirstYouTubeUrl(it.content || it.description),
             sourceName: src.sourceName,
             author: src.author,
@@ -100,7 +66,7 @@ export default async function SocialPage() {
   const trustedVideos = (await Promise.all(
     youtubeSources.map(async (src) => {
       if (!src.youtubeChannelId) return [] as any[]
-      const vids = await fetchChannelVideos(src.youtubeChannelId)
+      const vids = await fetchYouTubeChannelVideos(src.youtubeChannelId)
       return vids.slice(0, 1).map((v) => ({
         id: `${src.id}-${v.id}`,
         title: v.title,
@@ -118,7 +84,7 @@ export default async function SocialPage() {
   await Promise.all(
     featuredChannels.map(async (fc) => {
       if (fc.channelId) {
-        const vids = await fetchChannelVideos(fc.channelId)
+        const vids = await fetchYouTubeChannelVideos(fc.channelId)
         featuredChannelVideosMap[fc.id] = vids
       } else {
         featuredChannelVideosMap[fc.id] = []
@@ -130,7 +96,6 @@ export default async function SocialPage() {
     <>
       <JucheHeader />
       <SocialContent
-        yt={yt}
         trustedStories={trustedStories}
         trustedVideos={trustedVideos}
         featuredChannelVideosMap={featuredChannelVideosMap}

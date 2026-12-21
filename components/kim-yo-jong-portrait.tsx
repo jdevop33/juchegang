@@ -48,9 +48,12 @@ export function KimYoJongPortrait({ size = "medium", className = "" }: KimYoJong
           bg-river-current border-2 border-river-current
           relative
         ">
-          {/* SVG Portrait with bulletproof rendering */}
+          {/* 768px WebP rendered from /gallery/newest/김여정.svg. The original is 6.5 MB,
+              and next/image passes an SVG through untouched, so it was sent whole.
+              Keep this filename ASCII: the image URL goes into an HTTP Link header on
+              any page rendered at request time, and a header cannot carry Korean. */}
           <Image
-            src="/gallery/newest/김여정.svg"
+            src="/gallery/newest/kim-yo-jong.webp"
             alt="김여정 동지 - Kim Yo-jong Comrade"
             fill
             className="
@@ -58,7 +61,6 @@ export function KimYoJongPortrait({ size = "medium", className = "" }: KimYoJong
               transition-transform duration-300 ease-in-out
               hover:scale-110
             "
-            priority
             sizes="(max-width: 640px) 80px, (max-width: 768px) 128px, (max-width: 1024px) 192px, 224px"
             style={{
               objectFit: 'cover',

@@ -58,7 +58,7 @@ export function FeaturedChannel({ title, username, channelUrl, description, loca
             {videos.slice(0, 2).map((v) => (
               <a key={v.id} href={v.url} target="_blank" rel="noopener noreferrer" className="group block rounded-lg overflow-hidden border border-cream/10 bg-river-depths/30 hover:bg-river-depths/40">
                 <div className="w-full aspect-video bg-river-depths/40">
-                  <img src={v.thumbnail} alt={v.title} className="w-full h-full object-cover" />
+                  <img src={v.thumbnail} alt={v.title} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                 </div>
                 <div className="p-3">
                   <div className="text-cream/90 font-medium line-clamp-2 group-hover:text-korean-red">{v.title}</div>

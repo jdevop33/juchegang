@@ -18,12 +18,10 @@ import { trustedSources } from "@/data/trusted-sources"
 import { ExternalLink, Radio, MessageCircle, PlaySquare, FileText, Send, Headphones } from "lucide-react"
 
 export default function SocialContent({
-  yt,
   trustedStories,
   trustedVideos,
   featuredChannelVideosMap
 }: {
-  yt: any[]
   trustedStories: any[]
   trustedVideos: any[]
   featuredChannelVideosMap: Record<string, any[]>
@@ -342,6 +340,7 @@ export default function SocialContent({
                             className="w-full h-full"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             referrerPolicy="strict-origin-when-cross-origin"
+                            loading="lazy"
                             allowFullScreen
                           />
                         </div>
