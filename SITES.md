@@ -2,39 +2,35 @@
 
 The single map of the JucheGang / juche.org web properties: which repository builds which live site, and which repositories are dead. Every repository README in this family links here. **Update this file whenever a site moves.**
 
-Verified 28 October 2026 by checking live DNS, HTTP responses and page content against each repository's code.
+Last verified 21 December 2026 by checking live DNS, HTTP responses, page content and Vercel build statuses against each repository's code.
 
-## ⚠️ Current status (25 November 2026)
+## ⚠️ Current status (21 December 2026)
 
-**juchegang.ca is currently deployed from a private GitLab repo** (`jessecares/juchegang0f8`), not from the GitHub repo listed below.
+**kim.juche.org is down.** It answers `404 DEPLOYMENT_NOT_FOUND`. DNS still points at Vercel, but Vercel has no deployment assigned to that domain. The site itself is fine: the `juchegang-astro` project in the koreawins team builds `main` successfully and serves it at [kim.han-minjok.org](https://kim.han-minjok.org). To bring kim.juche.org back, add it under that project's Settings → Domains.
 
-- Live site: https://juchegang.ca (long-form journal / essays / numbers)
-- Framework: Next.js (not Astro)
-- The GitLab copy and any GitHub copies have already drifted. Updating one does not update the other.
-- Canonical tags on the GitLab version may still need to be set to `https://juchegang.ca`.
-- Plan: either connect the GitLab repo so it can be edited, or delete the Vercel project and redeploy from a clean GitHub repo that you control.
+**The jesse-james-projects Vercel account is blocked.** Since 25 November its `juchegang` project reports "Account is blocked" on every push to this repo. juche.org is unaffected because the `of8wins` project (panda3) builds and serves it. The juchegang.ca project lives in the blocked account and is still serving its last deployment; whether it can take a new one is unconfirmed.
 
-**juche.org** is live and correctly set (non-www canonical, 301 from www, fake hreflang removed). Source: this repo (`jdevop33/juchegang`).
+**juchegang.ca no longer builds from GitHub.** A pull request opened on jessejamesvictoria/juchegang0f8 on 21 December got no Vercel status at all, where the one on 28 October got a preview build. A note added here on 25 November says the Vercel project was pointed at a private GitLab repo, `jessecares/juchegang0f8`. That repo is not visible from GitHub tooling, so it is unconfirmed, but it fits. Until this is settled, a change merged on GitHub does not reach juchegang.ca. Either reconnect the Vercel project to the GitHub repo, or apply changes on GitLab too. On 21 December the live site still matched GitHub `main` (same 23 essays in the same order).
 
-**kim.juche.org** is the Astro site (`jessejamesvictoria/juchegang-astro`).
+**juche.org** is live, renewed to December 2027, and redirects www to the bare domain.
 
 ## Live sites
 
 | Site | Source repository | Vercel projects that build it (team) | Stack | What it is |
 |------|-------------------|-----------------------|-------|------------|
-| [juchegang.ca](https://juchegang.ca) and www | Currently: GitLab `jessecares/juchegang0f8` (was listed as jessejamesvictoria/juchegang0f8) | `juchegang.ca` | Next.js 15 | Personal journal: long-form essays, The Current, numerology explorer |
-| [juche.org](https://juche.org) and www | [jdevop33/juchegang](https://github.com/jdevop33/juchegang) (this repo) | `juchegang` (jesse-james-projects) **and** `of8wins` (panda3) | Next.js 15 | The 48 Laws of Excellence, briefings, peace and reunification content. Also served at sovereign-alpha.vercel.app |
-| [kim.juche.org](https://kim.juche.org) | [jessejamesvictoria/juchegang-astro](https://github.com/jessejamesvictoria/juchegang-astro) | `juchegang-astro` (jesse-james-projects) **and** `juchegang-astro` (koreawins) | Astro | "The die is cast" strategic-intelligence hub: The Current, Arithmetic, Report 7394-K, Support |
+| [juchegang.ca](https://juchegang.ca) and www | [jessejamesvictoria/juchegang0f8](https://github.com/jessejamesvictoria/juchegang0f8) on GitHub, but see the status note: Vercel may now build from GitLab `jessecares/juchegang0f8` | `juchegang.ca` (jesse-james-projects, account blocked) | Next.js 15 | Personal journal: long-form essays, The Current, numerology explorer |
+| [juche.org](https://juche.org) and www | [jdevop33/juchegang](https://github.com/jdevop33/juchegang) (this repo) | `of8wins` (panda3) builds and serves it. `juchegang` (jesse-james-projects) is also linked but blocked | Next.js 15 | The 48 Laws of Excellence, briefings, peace and reunification content. Also served at sovereign-alpha.vercel.app |
+| [kim.juche.org](https://kim.juche.org) (**down**) and [kim.han-minjok.org](https://kim.han-minjok.org) | [jessejamesvictoria/juchegang-astro](https://github.com/jessejamesvictoria/juchegang-astro) | `juchegang-astro` (koreawins, team name "solidarity"). It holds kim.han-minjok.org but not kim.juche.org | Astro | "The die is cast" strategic-intelligence hub: The Current, Arithmetic, Report 7394-K, Support |
 | [tiger.juche.org](https://tiger.juche.org) | [cherishwins/v0-korean-tiger-unity-campaign](https://github.com/cherishwins/v0-korean-tiger-unity-campaign) | `v0-korean-tiger-unity-campaign` (Jpanda) | Next.js (v0) | The Tiger Reunites campaign |
 
-All four deploy `main` to production on every merge. The projects are spread over four Vercel teams: jesse-james-projects, panda3, koreawins and Jpanda. **juche.org and kim.juche.org are each built by two Vercel projects**, so every push builds twice. Only one of each pair can hold the custom domain, and which one is not yet confirmed. Open each project's Domains tab, keep the one that holds the domain, and disconnect the Git link on the other.
+The projects are spread over four Vercel teams: jesse-james-projects, panda3, koreawins and Jpanda. **This repo is linked to two Vercel projects**, so every push is picked up twice: `of8wins` builds it and `juchegang` is refused. Disconnect the Git link on `juchegang` once the blocked account is sorted out.
 
 ### Accounts
 
 | | juchegang.ca | juche.org (and subdomains) |
 |---|---|---|
 | Registrar | GoDaddy Domains Canada | GoDaddy.com |
-| Expires | 13 October 2027 | **11 December 2026** |
+| Expires | 13 October 2027 | 11 December 2027 |
 | DNS | Cloudflare, records set to DNS only | Cloudflare, records set to DNS only |
 
 Keep the Cloudflare records **grey-clouded (DNS only)**. Vercel issues the TLS certificates itself, and proxying through Cloudflare on top of Vercel causes redirect loops unless SSL is set to Full (strict).

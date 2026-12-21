@@ -46,6 +46,18 @@ export async function GET(request: Request) {
 }
 ```
 
+### 6. Canonical URLs
+Every route sets its own: `alternates: { canonical: "/its/path" }` in the
+`metadata` it exports. A client page cannot export metadata, so it gets a
+sibling `layout.tsx` that does (see `app/mission/layout.tsx`), or is split into
+a server `page.tsx` and a `*-client.tsx` (see `app/truth-project/`).
+
+Never set a canonical in `app/layout.tsx`. Next.js does not merge `alternates`
+between a layout and a page, so a canonical in the root layout becomes the
+canonical of every page that sets none, which tells search engines the whole
+site is a copy of the homepage. For the same reason, do not put one in a
+layout that has child routes.
+
 ## Brand & Styling
 
 ### Colors (from BRAND.md)
