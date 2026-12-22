@@ -5,6 +5,7 @@ import { JucheHeader } from "@/components/juche-header"
 import { JucheFooter } from "@/components/juche-footer"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/briefings/architecture-of-sovereignty-kr" },
   title: "주권의 건축과 글로벌 개입의 메커니즘 | J Panda 전략 보고서",
   description: "인권, 군산복합체, 국가 서사에 대한 비교 분석. 조선민주주의인민공화국의 주권 원칙과 서방 개입주의 프레임워크 사이의 근본적 갈등을 탐구합니다.",
   openGraph: {

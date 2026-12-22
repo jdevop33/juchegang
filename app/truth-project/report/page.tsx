@@ -2,6 +2,13 @@ import Link from "next/link"
 import { ArrowLeft, FileText, Image as ImageIcon, Newspaper } from "lucide-react"
 import ImageViewer from "@/components/image-viewer"
 
+export const metadata = {
+  title: "Comprehensive Image Report",
+  description:
+    "Interactive visual review, inferred meaning, and narrative framing.",
+  alternates: { canonical: "/truth-project/report" },
+}
+
 export default function TruthProjectReportPage() {
   return (
     <div className="container mx-auto px-4 py-8">

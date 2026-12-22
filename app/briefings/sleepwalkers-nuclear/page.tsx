@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import SleepwalkersContent from "./sleepwalkers-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/sleepwalkers-nuclear" },
   title: "Sleepwalkers With Nuclear Weapons — Groupthink, Conformity & The Dunning-Kruger Apocalypse",
   description: "How cognitive biases, groupthink, and institutional conformity in nuclear-armed governments create existential risk. A White Tiger Publications analysis.",
   openGraph: {

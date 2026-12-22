@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArchitectureOfRuinContent } from "./architecture-of-ruin-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/architecture-of-ruin" },
   title: "The Architecture of Ruin | Juchegang",
   description:
     "What happens when you invite a superpower's weapons onto your soil to fight your neighbor. Six countries found out. Five of them are still paying.",

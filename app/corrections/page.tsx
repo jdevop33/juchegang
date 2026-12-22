@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import { CorrectionsContent } from "./corrections-content"
 
 export const metadata = {
+  alternates: { canonical: "/corrections" },
   title: "Corrections & Updates | Juchegang",
   description:
     "Living document corrections log. We research, verify, and publish corrections publicly. Transparency is credibility.",

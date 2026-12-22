@@ -7,6 +7,7 @@ import Link from "next/link"
 import { OsintContent } from "./osint-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/jcg-osint-070726" },
   title: "JCG-OSINT 070726: Islamabad Memorandum in Open Breach | Juchegang",
   description:
     "주체강 OSINT serialized report. Iran enforces the Hormuz corridor by fire; Washington revokes the oil waiver and resumes strikes; twelve million mourn a martyred leader. Key judgments with confidence levels, breach ledger, and peninsula implications.",

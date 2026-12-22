@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import F35SystemicFragilityContent from "./f35-systemic-fragility-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/f35-systemic-fragility" },
   title: "Systemic Fragility and Strategic Necessity — F-35 Lightning II Assessment",
   description: "Comprehensive life-cycle assessment of the F-35 Lightning II program and Western defense industrial capacity in an era of great power competition.",
   openGraph: {

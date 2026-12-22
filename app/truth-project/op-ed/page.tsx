@@ -1,6 +1,10 @@
 import fs from "node:fs/promises"
 import path from "node:path"
 
+export const metadata = {
+  alternates: { canonical: "/truth-project/op-ed" },
+}
+
 export const dynamic = "force-static"
 
 async function getOpEd(): Promise<string> {

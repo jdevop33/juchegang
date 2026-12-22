@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import NewWeaponsContent from "./new-weapons-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/new-weapons" },
   title: "The New Weapons — A Plain-Language Guide to Defense Energy & Materials",
   description: "What's changed in military technology since 2003: nuclear materials, advanced explosives, and energy systems powering the next generation of defense.",
   openGraph: {

@@ -4,6 +4,7 @@ import NGORegimeChangeContent from "./ngo-regime-change-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/ngo-regime-change" },
   title: "NGOs and Regime Change",
   description:
     "How humanitarian rhetoric masks geopolitical operations. The sophisticated network of organizations that serve as instruments of foreign influence rather than genuine humanitarian assistance.",

@@ -4,6 +4,7 @@ import EUUkraineAidContent from "./eu-ukraine-aid-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/eu-ukraine-aid" },
   title: "The Tipping Point: How Europe's €90 Billion Gamble on Ukraine Could Reshape Global Finance",
   description:
     "Analysis of the EU's €90 billion loan package for Ukraine, examining the complex financial architecture built on uncertain assumptions about Russian reparations and risks for European taxpayers.",

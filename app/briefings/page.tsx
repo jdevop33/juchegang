@@ -5,14 +5,7 @@ import BriefingsContent from "./briefings-content"
 export const metadata = {
   title: "Briefings",
   description: "Primary-source briefings and research notes.",
-  alternates: {
-    canonical: "/briefings",
-    languages: {
-      "en": "/briefings",
-      "ko-KR": "/briefings",
-      "ko-KP": "/briefings",
-    },
-  },
+  alternates: { canonical: "/briefings" },
 }
 
 export default function BriefingsIndexPage() {

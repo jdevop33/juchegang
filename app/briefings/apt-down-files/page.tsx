@@ -4,6 +4,7 @@ import APTDownContent from "./apt-down-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/apt-down-files" },
   title: "The APT Down Files: Inside the breach of a nation-state hacker",
   description:
     "Analysis of the APT Down leak presented at DEF CON 2025, attribution complexities, exposed tooling, infrastructure, and implications for cyber attribution.",

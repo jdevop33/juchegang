@@ -4,14 +4,7 @@ export const metadata: Metadata = {
   title: "Media Manipulation Decoded",
   description:
     "How six corporations control 90% of what you see, think, and believe. The psychological weapons of mass distraction exposed.",
-  alternates: {
-    canonical: "/briefings/media-manipulation-decoded",
-    languages: {
-      en: "/briefings/media-manipulation-decoded",
-      "ko-KR": "/briefings/media-manipulation-decoded",
-      "ko-KP": "/briefings/media-manipulation-decoded",
-    },
-  },
+  alternates: { canonical: "/briefings/media-manipulation-decoded" },
   openGraph: {
     type: "article",
     title: "Media Manipulation Decoded — Juche GanG",

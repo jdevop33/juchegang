@@ -4,6 +4,7 @@ import UkraineDeceptionContent from "./ukraine-deception-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/ukraine-deception" },
   title: "The Ukraine Deception: How NATO Expansion Manufactured a War",
   description: "Analysis of NATO expansion violations, sabotaged peace talks, and systematic manufacturing of conflict for imperial objectives.",
   openGraph: {

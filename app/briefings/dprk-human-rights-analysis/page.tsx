@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import DprkHumanRightsContent from "./dprk-human-rights-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/dprk-human-rights-analysis" },
   title: "Human Rights: Who Has the Standing to Judge? — A Comparative Analysis",
   description: "The DPRK has ratified more core human rights treaties than the United States — five versus three. A comparative analysis of human rights records across nations.",
   openGraph: {

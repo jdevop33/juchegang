@@ -7,6 +7,7 @@ import Link from "next/link"
 import { EndOfEndingsContent } from "./end-of-endings-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/end-of-endings" },
   title: "The End of Endings: War Termination and the Algorithmic Precipice | Juchegang",
   description:
     "A grand audit of war termination, historical revisionism, and the algorithmic precipice. Why wars no longer end, who writes the history when they do, and what happens when machines inherit both jobs.",

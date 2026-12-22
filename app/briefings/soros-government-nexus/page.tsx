@@ -4,6 +4,7 @@ import SorosGovernmentNexusContent from "./soros-government-nexus-content"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/soros-government-nexus" },
   title: "The Soros-Government Nexus",
   description:
     "A comprehensive examination of documented relationships spanning financial partnerships, personnel exchanges, and policy influence operations. Over $300 million in government funding revealed.",

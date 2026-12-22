@@ -4,6 +4,7 @@ import Image from "next/image"
 import { Scale, CheckCircle2, AlertCircle } from "lucide-react"
 
 export const metadata = {
+  alternates: { canonical: "/content-usage" },
 	title: "Content Usage & Attribution",
 	description: "How to reuse Juche GanG content under CC BY 4.0",
 }

@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import ActivationParadigmContent from "./activation-paradigm-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/international-ideologies/activation-paradigm" },
   title: "Activation Paradigm: Why People Support Demanding ALMPs",
   description:
     "Plain-language summary of Van Hootegem et al. (2023) on ideological roots of public support for demanding active labour market policies.",

@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import BRICSDedollarizationContent from "./brics-dedollarization-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/brics-dedollarization" },
   title: "De-dollarization momentum accelerates as BRICS reshapes global finance",
   description:
     "Analysis of BRICS payment systems, Federal Reserve constraints, alternative infrastructure development, and quantified impacts on US fiscal sustainability.",

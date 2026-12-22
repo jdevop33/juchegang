@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ArrowLeft, Brain, Film, AlertTriangle, Users, Lightbulb, Target } from "lucide-react"
 
 export const metadata = {
+  alternates: { canonical: "/truth-project/fiction-becomes-fact" },
   title: "When Fiction Becomes Fact: The Psychology of Narrative Dependence - Truth Project",
   description: "Investigation into how humans increasingly use fictional narratives as psychological anchors for real-world decision-making, replacing authentic mentors and lived experiences.",
   openGraph: {

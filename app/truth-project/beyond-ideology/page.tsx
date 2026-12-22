@@ -5,6 +5,7 @@ import { BeyondIdeologyClient } from "./client-component"
 import { StructuredData } from "@/components/structured-data"
 
 export const metadata = {
+  alternates: { canonical: "/truth-project/beyond-ideology" },
   title: "Beyond Ideology: The Psychology of Political Division - Truth Project",
   description: "Dr. Roy's groundbreaking lecture on how ideologies manipulate us through fear and division, and the path to unity through understanding.",
 }

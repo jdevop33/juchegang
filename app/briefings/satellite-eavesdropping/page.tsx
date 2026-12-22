@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import SatelliteEavesdroppingContent from "./satellite-eavesdropping-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/satellite-eavesdropping" },
   title: "Don't Look Up — The $800 Satellite Eavesdropping Crisis Hiding in Plain Sight",
   description: "How consumer-grade equipment exposed military secrets, phone calls, banking data, and critical infrastructure across two continents. ~50% of GEO satellite signals are unencrypted.",
   openGraph: {

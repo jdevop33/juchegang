@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import InternationalIdeologiesContent from "./international-ideologies-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/international-ideologies" },
   title: "International Ideologies: Plain-Language Guide",
   description:
     "A clear, accessible overview of how ideological belief systems shape world politics, based on peer‑reviewed scholarship.",

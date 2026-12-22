@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import PerformativeEthicsContent from "./performative-ethics-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/performative-ethics-sanctions" },
   title: "Performative Ethics and the Sanctions Regime — Virtue Theater, Structural Violence & Global Hierarchy",
   description: "Academic analysis of how international sanctions function as a codified global caste system, maintained through media manipulation, moral grandstanding, and the criminalization of compassion.",
   openGraph: {

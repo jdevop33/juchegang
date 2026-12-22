@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import OtCybersecurityContent from "./ot-cybersecurity-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/ot-cybersecurity" },
   title: "OT Cybersecurity Vulnerabilities in Military Critical Infrastructure — JPanda Papers",
   description: "Strategic analysis of operational technology cybersecurity vulnerabilities across military installations, examining nation-state threats, the air gap myth, and defense strategies for ICS/SCADA systems.",
   openGraph: {

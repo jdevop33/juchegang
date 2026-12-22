@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import NorthKoreaDeceptionContent from "../north-korea-deception/north-korea-deception-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/dprk-narrative" },
   title: "The DPRK Narrative: Manufactured Threats and the War Machine",
   description:
     "A long-form analysis of how threat inflation, media funding pipelines, and frozen-conflict capitalism sustain the imperial security architecture.",

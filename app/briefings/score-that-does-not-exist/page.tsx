@@ -7,6 +7,7 @@ import Link from "next/link"
 import { ScoreContent } from "./score-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/score-that-does-not-exist" },
   title: "The Score That Does Not Exist — 존재하지 않는 점수 | Juchegang",
   description:
     "Social credit, reputation-scored lending, and the predatory machine China shut down while the West kept it running. Every claim verified against primary sources.",

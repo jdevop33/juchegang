@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import NavySealsCiviliansContent from "./navy-seals-civilians-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/navy-seals-civilians" },
   title: "When the Tables Turn: A Story of Perspective",
   description:
     "How different does the same story feel when it's our forces vs. their forces? An examination of perspective in military operations.",

@@ -4,14 +4,7 @@ export const metadata: Metadata = {
   title: "Koch Industries and Venezuelan Oil",
   description:
     "Uncovering the complex web of economic interests, political tensions, and strategic dependencies. The $409 million FertiNitro dispute and refinery infrastructure built for Venezuelan crude.",
-  alternates: {
-    canonical: "/briefings/koch-venezuelan-oil",
-    languages: {
-      en: "/briefings/koch-venezuelan-oil",
-      "ko-KR": "/briefings/koch-venezuelan-oil",
-      "ko-KP": "/briefings/koch-venezuelan-oil",
-    },
-  },
+  alternates: { canonical: "/briefings/koch-venezuelan-oil" },
   openGraph: {
     type: "article",
     title: "Koch Industries and Venezuelan Oil — Juche GanG",

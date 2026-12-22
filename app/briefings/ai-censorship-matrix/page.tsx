@@ -3,6 +3,7 @@ import { JucheFooter } from "@/components/juche-footer"
 import { BriefingBanner } from "@/components/briefing-banner"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/ai-censorship-matrix" },
   title: "The AI Censorship Matrix: How Western LLMs Suppress Anti‑Imperial Perspectives",
   description: "Examining how training data, platform incentives, and content filtering produce systematic blind spots in mainstream AIs.",
   openGraph: {

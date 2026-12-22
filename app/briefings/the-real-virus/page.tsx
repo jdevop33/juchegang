@@ -4,6 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/the-real-virus" },
   title: "The Real Virus: Is the Programming Rotting Your Brain? | JPanda Editorial",
   description:
     "While Americans argue about culture wars, the real infection is economic: dependency on Chinese manufacturing, Russian nuclear fuel, and a debt spiral that no amount of money printing can fix.",

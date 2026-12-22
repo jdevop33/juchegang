@@ -4,6 +4,7 @@ import { BriefingBanner } from "@/components/briefing-banner"
 import CovertOperationsContent from "./covert-operations-content"
 
 export const metadata = {
+  alternates: { canonical: "/briefings/covert-operations-declassified" },
   title: "Declassified: US Covert Operations and Their Human Cost",
   description:
     "Documented US covert operations that resulted in civilian casualties, based on declassified documents, congressional investigations, and credible historical sources.",

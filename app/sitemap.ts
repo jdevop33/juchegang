@@ -4,6 +4,10 @@ import path from 'node:path'
 
 const BASE_URL = 'https://juche.org'
 
+// Routes that next.config.mjs redirects elsewhere. Their folders still exist,
+// but a sitemap should list only the URL a visitor ends up on.
+const REDIRECTED = new Set(['briefings/north-korea-deception'])
+
 function listDirSlugs(dir: string): string[] {
   try {
     return fs
@@ -11,6 +15,7 @@ function listDirSlugs(dir: string): string[] {
       .filter((entry) => entry.isDirectory())
       .map((entry) => entry.name)
       .filter((name) => !name.startsWith('_') && !name.startsWith('.'))
+      .filter((name) => !REDIRECTED.has(`${path.basename(dir)}/${name}`))
       .filter((name) => {
         // Only include directories that actually have a page.tsx
         return fs.existsSync(path.join(dir, name, 'page.tsx'))
