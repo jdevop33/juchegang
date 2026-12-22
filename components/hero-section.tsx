@@ -31,6 +31,9 @@ export function HeroSection() {
           fill
           className="object-cover object-[center_60%] opacity-90"
           priority
+          // `priority` preloads the image but leaves it at the browser's default
+          // fetch priority. This is the largest thing on the page, so say so.
+          fetchPriority="high"
           sizes="100vw"
           quality={80}
         />

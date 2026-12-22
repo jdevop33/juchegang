@@ -26,6 +26,9 @@ export default function IranSnapbackBriefing() {
     <main className="min-h-[100dvh] bg-river-depths text-cream">
       <JucheHeader />
   <BriefingBanner src="/images/briefing3banner.png" alt="Iran sanctions showdown" aspect="12/5" contain overlay="bottom" priority />
+      {/* The banner image carries the title visually; this gives the page the
+          one text heading that screen readers and search engines look for. */}
+      <h1 className="sr-only">Europe&apos;s Last Stand: The Iran Sanctions Showdown</h1>
       <IranSnapbackContent />
       <JucheFooter />
     </main>

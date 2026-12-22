@@ -45,6 +45,7 @@ export function BriefingBanner({
           alt={alt}
           fill
           priority={priority}
+          fetchPriority={priority ? "high" : undefined}
           className={clsx(contain ? "object-contain" : "object-cover")}
           sizes="100vw"
           unoptimized={unoptimized}

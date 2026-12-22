@@ -222,9 +222,12 @@ export const decks: LibraryResource[] = [
     description: 'Visual breakdown of EU financial commitments to Ukraine with analysis and sources',
     type: 'slides',
     category: 'decks',
-    fileSize: '5.8 MB',
-    pageCount: 12,
-    downloadUrl: '/documents/JPanda James_ €90B Ukraine Shock/',
+    // Only this one slide of the deck is in the repo. The link used to point at
+    // the folder, which is not a file and answered 404. Restore the 12-slide
+    // count and size when the full deck is added.
+    fileSize: '444 KB',
+    pageCount: 1,
+    downloadUrl: '/documents/JPanda James_ €90B Ukraine Shock/2.png',
     author: 'JPanda',
     publishedAt: '2024-12-27',
     tags: ['ukraine', 'eu', 'economics', 'geopolitics', 'analysis'],
