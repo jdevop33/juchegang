@@ -188,7 +188,7 @@ export default function LibraryPage() {
                       <div className="flex items-center gap-4 text-[10px] uppercase tracking-[0.2em] font-medium text-cream/40">
                         <span className="px-2 py-1 rounded bg-white/5">{resource.type}</span>
                         <span>{resource.fileSize}</span>
-                        {resource.pageCount && <span>{resource.pageCount} pages</span>}
+                        {resource.pageCount && <span>{resource.pageCount} {resource.pageCount === 1 ? 'page' : 'pages'}</span>}
                       </div>
                     </div>
                     <div className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center transition-all duration-500 group-hover:bg-white group-hover:border-white">

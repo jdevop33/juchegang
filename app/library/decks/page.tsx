@@ -138,7 +138,7 @@ export default function DecksPage() {
                   )}
                   {deck.slideCount > 0 && (
                     <div className="absolute bottom-2 right-2 px-2 py-1 bg-river-depths/70 text-cream text-xs rounded">
-                      {deck.slideCount} slides
+                      {deck.slideCount} {deck.slideCount === 1 ? 'slide' : 'slides'}
                     </div>
                   )}
                   {deck.featured && (

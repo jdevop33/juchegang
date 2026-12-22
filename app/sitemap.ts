@@ -39,7 +39,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/corrections', freq: 'weekly' as const, priority: 0.8 },
     { path: '/mission', freq: 'monthly' as const, priority: 0.8 },
     { path: '/gallery', freq: 'monthly' as const, priority: 0.7 },
+    { path: '/gallery/unity-reconnaissance', freq: 'monthly' as const, priority: 0.5 },
     { path: '/library', freq: 'weekly' as const, priority: 0.7 },
+    { path: '/library/documents', freq: 'weekly' as const, priority: 0.6 },
+    { path: '/library/decks', freq: 'weekly' as const, priority: 0.6 },
     { path: '/social', freq: 'weekly' as const, priority: 0.7 },
     { path: '/channels', freq: 'weekly' as const, priority: 0.7 },
     { path: '/network', freq: 'monthly' as const, priority: 0.6 },
@@ -48,6 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/cuisine-traditions', freq: 'monthly' as const, priority: 0.6 },
     { path: '/youth-empowerment', freq: 'monthly' as const, priority: 0.6 },
     { path: '/peace-timeline', freq: 'monthly' as const, priority: 0.6 },
+    { path: '/civilizations', freq: 'monthly' as const, priority: 0.6 },
     { path: '/content-usage', freq: 'yearly' as const, priority: 0.3 },
   ]
 
